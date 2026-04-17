@@ -10,7 +10,7 @@ I approach video games not just as entertainment, but as **complex logical syste
 - 🏆 **Milestones:** - *Inclusivity Award* & *Creativity Award* at UTP Game Lab 5.0.
   - Shipped "Under Your Mask" in 4 days for Global Game Jam 2026.
 - 🤝 **Community:** Active member of **GDUTP** (Game Dev UTP), promoting collaboration among Peruvian developers.
-- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/alvaro-roldan-073a23258/) | [Portfolio](https://zer0lol.github.io/)
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/alvaro-roldan-candiotti-073a23258/) | [Portfolio](https://zer0lol.github.io/portfolio/)
 
 ---
 
