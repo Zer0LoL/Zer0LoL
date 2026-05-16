@@ -6,7 +6,7 @@ I approach video games not just as entertainment, but as complex logical systems
 
 ### What I'm up to
 
-*   **Currently:** Developing games, participating in Game Jams, and testing multiplayer environments at Lionbridge Games.
+*   **Currently:** making games
 *   **Milestones:** 
     *   Shipped "Krow Inc." for the Gamedev.js Jam 2026.
     *   Solo-developed and shipped "Under Your Mask" in 4 days for Global Game Jam 2026.
