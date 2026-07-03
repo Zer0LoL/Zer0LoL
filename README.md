@@ -11,7 +11,7 @@ I approach video games not just as entertainment, but as complex logical systems
     *   Shipped "Krow Inc." for the Gamedev.js Jam 2026.
     *   Solo-developed and shipped "Under Your Mask" in 4 days for Global Game Jam 2026.
     *   Inclusivity Award & Creativity Award at UTP Game Lab 5.0.
-*   **Community:** Active member of GDUTP (Game Dev UTP), promoting collaboration among Peruvian developers.
+*   **Community:** Active member of the Peruvian gaming industry, promoting collaboration among Peruvian developers.
 *   **Reach me:** [LinkedIn](https://www.linkedin.com/in/alvaro-roldan-candiotti-073a23258/) | [Portfolio](https://zer0lol.github.io/portfolio/)
 
 ---
